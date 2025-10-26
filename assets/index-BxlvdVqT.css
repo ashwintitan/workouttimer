@@ -1,0 +1,1 @@
+@tailwind base;@tailwind components;@tailwind utilities;html,body,#root{height:100%}body{font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica Neue,Arial}@keyframes pulse-smooth{0%,to{transform:scale(1);opacity:1}50%{transform:scale(1.05);opacity:.8}}.animate-pulse{animation:pulse-smooth 1s ease-in-out infinite}
