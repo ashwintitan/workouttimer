@@ -2,7 +2,7 @@
   "name": "workout-timer",
   "version": "1.0.0",
   "private": true,
-  "homepage": "https://ashwintitan.github.io/workout-timer",
+  "homepage": "https://ashwintitan.github.io/workouttimer",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
